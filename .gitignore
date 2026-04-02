@@ -1,0 +1,33 @@
+# Python bytecode and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+*.env
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Vercel build output
+.vercel/
+
+# Logs and temp files
+*.log
+*.tmp
